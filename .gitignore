@@ -1,0 +1,27 @@
+# Simulation outputs
+*.vcd
+*.log
+processor_sim
+obj_dir/
+
+# Build artifacts
+*.o
+*.elf
+*.bin
+*.hex
+build/
+*.dump
+*.map
+
+# Editor temporaries
+*.swp
+*.swo
+*~
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# System
+.cache/
