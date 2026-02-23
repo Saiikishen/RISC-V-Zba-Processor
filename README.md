@@ -79,11 +79,9 @@ make wave
 | Pipeline Hazards| ✅ Pass | Load-use & Branch flush tests |
 | C Compatibility | ✅ Pass | GCC-compiled bare-metal tests |
 
-For a detailed analysis of the Zba verification fixes, see [docs/walkthrough.md](docs/walkthrough.md).
 
 ---
 
 ## Documentation & References
 - [Zba Extension Specification](https://github.com/riscv/riscv-bitmanip)
-- [Project To-Do List](TODO.md)
 - [Data Flow Analysis](docs/data_flow.md)
